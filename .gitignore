@@ -1,0 +1,8 @@
+node_modules/
+*.log
+npm-debug.log*
+.DS_Store
+.env
+.vscode/
+*.tmp
+*.temp

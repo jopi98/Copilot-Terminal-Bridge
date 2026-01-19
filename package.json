@@ -1,0 +1,15 @@
+{
+  "name": "copilot-terminal-bridge",
+  "version": "1.0.0",
+  "description": "Bridge server enabling GitHub Copilot to interact with terminal sessions while you watch in real-time",
+  "main": "terminal-bridge.js",
+  "scripts": {
+    "start": "node terminal-bridge.js"
+  },
+  "dependencies": {
+    "@xterm/headless": "^6.0.0",
+    "express": "^5.2.1",
+    "node-pty": "^1.1.0",
+    "ws": "^8.19.0"
+  }
+}
